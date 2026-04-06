@@ -1,0 +1,10 @@
+Tiêu chí                Constructor Injection               Field Injection         Setter Injection
+-----------------------------------------------------------------------------------------------------
+Độ an toàn              Cao (bắt buộc có dependency)        Có thể null             Có thể null
+Test (Unit test)        Rất dễ mock                         Khó test                Trung bình
+Tính bất biến           Có (final)                          Không                   Không
+Dependency              Rõ ngay constructor                 Ẩn                      Không rõ ngay
+Loose Coupling          Tốt nhất                            Trung bình              Trung bình
+Optional dependency     Không phù hợp                       Không                   Phù hợp
+
+Lựa chọn phù hợp nhất: Constructor Injection
